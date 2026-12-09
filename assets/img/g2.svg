@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="كوباية كولد برو بالتلج">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F4E6D6"/><stop offset="1" stop-color="#EBD5BE"/>
+    </linearGradient>
+    <linearGradient id="brew" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8A5433"/><stop offset="1" stop-color="#5E3820"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg2)"/>
+  <circle cx="400" cy="360" r="250" fill="#FFF6EA" opacity=".55"/>
+
+  <!-- الكوباية -->
+  <path d="M300 210h200l-16 400a34 34 0 0 1-34 32h-100a34 34 0 0 1-34-32z" fill="#FFFFFF" opacity=".55"/>
+  <path d="M310 340h180l-11 272a26 26 0 0 1-26 24h-106a26 26 0 0 1-26-24z" fill="url(#brew)"/>
+
+  <!-- تلج -->
+  <g fill="#FFFFFF" opacity=".45">
+    <rect x="336" y="270" width="72" height="72" rx="14" transform="rotate(-12 372 306)"/>
+    <rect x="404" y="316" width="66" height="66" rx="14" transform="rotate(16 437 349)"/>
+    <rect x="352" y="360" width="62" height="62" rx="13" transform="rotate(8 383 391)"/>
+  </g>
+
+  <!-- شفاطة -->
+  <rect x="470" y="150" width="18" height="330" rx="9" fill="#B0603A" transform="rotate(14 479 315)"/>
+
+  <!-- حافة -->
+  <ellipse cx="400" cy="210" rx="100" ry="18" fill="#FFFFFF" opacity=".75"/>
+  <ellipse cx="400" cy="210" rx="88" ry="13" fill="#8A5433" opacity=".55"/>
+
+  <!-- قطرات -->
+  <g fill="#FFFFFF" opacity=".7">
+    <circle cx="316" cy="420" r="6"/><circle cx="322" cy="470" r="4"/>
+    <circle cx="484" cy="400" r="5"/><circle cx="488" cy="452" r="3.5"/>
+  </g>
+
+  <!-- الطرابيزة -->
+  <rect x="0" y="650" width="800" height="150" fill="#B16B43"/>
+  <rect x="0" y="650" width="800" height="12" fill="#C47C51"/>
+  <ellipse cx="400" cy="655" rx="150" ry="22" fill="#8E4E2C" opacity=".35"/>
+</svg>

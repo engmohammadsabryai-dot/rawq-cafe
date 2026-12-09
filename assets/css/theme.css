@@ -60,6 +60,19 @@ body {
 }
 
 img { max-width: 100%; display: block; }
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
 a { color: inherit; text-decoration: none; }
 button { font: inherit; }
 
@@ -85,6 +98,9 @@ p { margin: 0 0 1rem; }
 }
 
 .section { padding: clamp(56px, 8vw, 96px) 0; }
+
+/* عشان الهيدر الثابت ما يغطّيش أول القسم لما تدوس على لينك في القائمة */
+section[id] { scroll-margin-top: calc(var(--header-h) + 16px); }
 .section--sand { background: var(--sand); }
 
 .eyebrow {

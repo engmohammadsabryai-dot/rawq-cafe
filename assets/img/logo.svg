@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="كافيه رَوق">
+  <rect width="48" height="48" rx="12" fill="#b0603a"/>
+  <path d="M15 19h16v7.5A6.5 6.5 0 0 1 24.5 33h-3A6.5 6.5 0 0 1 15 26.5V19z" fill="#FDFAF6"/>
+  <path d="M31 21h2.5a3.5 3.5 0 0 1 0 7H31" fill="none" stroke="#FDFAF6" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M19 14.5c0-1.6 1.6-1.6 1.6-3.2M24 14.5c0-1.6 1.6-1.6 1.6-3.2M29 14.5c0-1.6 1.6-1.6 1.6-3.2" fill="none" stroke="#FDFAF6" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+</svg>

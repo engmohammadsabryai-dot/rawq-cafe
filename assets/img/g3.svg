@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="طبق بسبوسة بالفستق">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F7E9DA"/><stop offset="1" stop-color="#EFD9C3"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg3)"/>
+  <circle cx="400" cy="420" r="270" fill="#FFF7EC" opacity=".6"/>
+
+  <!-- الطبق -->
+  <ellipse cx="400" cy="480" rx="272" ry="152" fill="#FDFAF6"/>
+  <ellipse cx="400" cy="480" rx="218" ry="118" fill="#F3E3D8"/>
+
+  <!-- مربعات البسبوسة -->
+  <g>
+    <path d="M180 470l86-44 86 44-86 44z" fill="#EFD3A0"/>
+    <path d="M180 470v40l86 44v-40z" fill="#DEB87C"/>
+    <path d="M352 470v40l-86 44v-40z" fill="#D2AC70"/>
+
+    <path d="M300 388l86-44 86 44-86 44z" fill="#E9C98F"/>
+    <path d="M300 388v40l86 44v-40z" fill="#D9B173"/>
+    <path d="M472 388v40l-86 44v-40z" fill="#CDA467"/>
+
+    <path d="M420 470l86-44 86 44-86 44z" fill="#EFD3A0"/>
+    <path d="M420 470v40l86 44v-40z" fill="#DEB87C"/>
+    <path d="M592 470v40l-86 44v-40z" fill="#D2AC70"/>
+  </g>
+
+  <!-- فستق -->
+  <g fill="#5C6B4B">
+    <circle cx="250" cy="466" r="8"/><circle cx="300" cy="486" r="7"/>
+    <circle cx="370" cy="384" r="8"/><circle cx="424" cy="404" r="7"/>
+    <circle cx="490" cy="466" r="8"/><circle cx="540" cy="486" r="7"/>
+    <circle cx="336" cy="404" r="6"/><circle cx="456" cy="404" r="6"/>
+  </g>
+
+  <!-- شوكة -->
+  <g transform="rotate(-14 648 500)">
+    <rect x="640" y="330" width="16" height="230" rx="8" fill="#B9AFA2"/>
+    <rect x="616" y="286" width="11" height="52" rx="5" fill="#B9AFA2"/>
+    <rect x="640" y="278" width="11" height="60" rx="5" fill="#B9AFA2"/>
+    <rect x="664" y="286" width="11" height="52" rx="5" fill="#B9AFA2"/>
+  </g>
+</svg>

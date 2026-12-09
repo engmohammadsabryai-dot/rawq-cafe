@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="فطار شرقي: طبق فول وعيش وطماطم">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F6E8D9"/><stop offset="1" stop-color="#EDD6BF"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg4)"/>
+  <circle cx="400" cy="400" r="270" fill="#FFF7EC" opacity=".5"/>
+
+  <!-- طبق الفول -->
+  <ellipse cx="360" cy="500" rx="220" ry="128" fill="#FDFAF6"/>
+  <ellipse cx="360" cy="492" rx="180" ry="100" fill="#F3E3D8"/>
+  <path d="M198 470a162 92 0 0 0 324 0z" fill="#6B4429"/>
+  <ellipse cx="360" cy="470" rx="162" ry="40" fill="#7A4E2E"/>
+  <g fill="#8C5B34">
+    <circle cx="300" cy="474" r="12"/><circle cx="345" cy="486" r="10"/><circle cx="392" cy="472" r="12"/>
+    <circle cx="425" cy="486" r="9"/><circle cx="268" cy="486" r="8"/>
+  </g>
+  <path d="M262 462c40-16 130-16 190 4" fill="none" stroke="#E8B04B" stroke-width="8" stroke-linecap="round" opacity=".85"/>
+
+  <!-- عيش -->
+  <g>
+    <ellipse cx="608" cy="536" rx="108" ry="66" fill="#E9C98F"/>
+    <ellipse cx="608" cy="524" rx="96" ry="56" fill="#F0D6A6"/>
+    <g fill="#D9B173">
+      <circle cx="576" cy="512" r="7"/><circle cx="618" cy="500" r="8"/><circle cx="644" cy="524" r="6"/>
+      <circle cx="588" cy="540" r="6"/><circle cx="626" cy="540" r="7"/>
+    </g>
+  </g>
+
+  <!-- طماطم وخيار -->
+  <g>
+    <circle cx="200" cy="596" r="34" fill="#C5533B"/>
+    <circle cx="200" cy="596" r="22" fill="#E07A5F"/>
+    <circle cx="262" cy="606" r="30" fill="#6E8B5A"/>
+    <circle cx="262" cy="606" r="19" fill="#A8C08F"/>
+  </g>
+
+  <!-- كوباية شاي -->
+  <g>
+    <path d="M470 258h96l-9 62a20 20 0 0 1-20 18h-38a20 20 0 0 1-20-18z" fill="#FFFFFF" opacity=".8"/>
+    <path d="M478 300h80l-6 44a14 14 0 0 1-14 12h-40a14 14 0 0 1-14-12z" fill="#A9673A"/>
+    <ellipse cx="518" cy="258" rx="48" ry="11" fill="#FFFFFF" opacity=".9"/>
+    <path d="M566 274c26 0 26 40 0 40" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" opacity=".8"/>
+    <path d="M500 234c-10-14 10-20 0-34" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity=".6"/>
+  </g>
+
+  <!-- الطرابيزة -->
+  <rect x="0" y="650" width="800" height="150" fill="#B16B43"/>
+  <rect x="0" y="650" width="800" height="12" fill="#C47C51"/>
+</svg>

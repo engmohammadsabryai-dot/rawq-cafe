@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="ماكينة إسبريسو على البار">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F6E8D9"/><stop offset="1" stop-color="#EED8C2"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D6CFC4"/><stop offset="1" stop-color="#AEA598"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg1)"/>
+
+  <!-- رف علوي -->
+  <rect x="130" y="170" width="540" height="14" rx="7" fill="#B0603A"/>
+  <g fill="#FDFAF6">
+    <path d="M186 170v-34a16 16 0 0 1 32 0v34z"/>
+    <path d="M248 170v-28a14 14 0 0 1 28 0v28z"/>
+    <path d="M310 170v-40a18 18 0 0 1 36 0v40z"/>
+    <path d="M420 170v-30a15 15 0 0 1 30 0v30z"/>
+  </g>
+  <g fill="none" stroke="#B0603A" stroke-width="4" opacity=".4">
+    <path d="M198 132c0-10 8-10 8-20"/><path d="M262 138c0-10 8-10 8-20"/>
+  </g>
+
+  <!-- ماكينة إسبريسو -->
+  <g>
+    <rect x="248" y="286" width="304" height="24" rx="12" fill="#8F867A"/>
+    <g fill="#FDFAF6">
+      <path d="M272 286v-26a14 14 0 0 1 28 0v26z"/>
+      <path d="M320 286v-22a12 12 0 0 1 24 0v22z"/>
+      <path d="M364 286v-30a14 14 0 0 1 28 0v30z"/>
+    </g>
+    <rect x="248" y="310" width="304" height="190" rx="22" fill="url(#steel)"/>
+    <rect x="248" y="310" width="304" height="52" rx="22" fill="#9A9185"/>
+    <rect x="274" y="326" width="86" height="18" rx="9" fill="#F3E3D8" opacity=".85"/>
+    <circle cx="484" cy="335" r="13" fill="#B0603A"/>
+    <circle cx="516" cy="335" r="13" fill="#E6DCD0" opacity=".8"/>
+
+    <!-- رأس المجموعة -->
+    <rect x="352" y="392" width="96" height="34" rx="8" fill="#5F594F"/>
+    <rect x="266" y="404" width="94" height="12" rx="6" fill="#4A453E"/>
+    <rect x="250" y="400" width="22" height="20" rx="6" fill="#4A453E"/>
+
+    <!-- صينية التنقيط -->
+    <rect x="252" y="470" width="296" height="30" rx="10" fill="#6E675D"/>
+    <g stroke="#5B554D" stroke-width="3">
+      <path d="M272 478v14M292 478v14M312 478v14M332 478v14M352 478v14M372 478v14M392 478v14M412 478v14M432 478v14M452 478v14M472 478v14M492 478v14M512 478v14"/>
+    </g>
+
+    <!-- كوبايات -->
+    <g fill="#FDFAF6">
+      <path d="M348 428h56l-6 40a10 10 0 0 1-10 9h-24a10 10 0 0 1-10-9z"/>
+      <path d="M430 428h56l-6 40a10 10 0 0 1-10 9h-24a10 10 0 0 1-10-9z"/>
+    </g>
+    <ellipse cx="376" cy="428" rx="28" ry="7" fill="#6B4429"/>
+    <ellipse cx="458" cy="428" rx="28" ry="7" fill="#6B4429"/>
+
+    <!-- بخار -->
+    <g fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" opacity=".6">
+      <path d="M376 408c-12-18 12-26 0-46"/>
+      <path d="M458 402c-12-18 12-26 0-46"/>
+    </g>
+
+    <!-- ذراع البخار -->
+    <path d="M556 352h22c12 0 12 58 0 58h-18" fill="none" stroke="#9A9185" stroke-width="12" stroke-linecap="round"/>
+  </g>
+
+  <!-- البار -->
+  <rect x="0" y="600" width="800" height="200" fill="#B16B43"/>
+  <rect x="0" y="600" width="800" height="12" fill="#C47C51"/>
+  <ellipse cx="400" cy="606" rx="190" ry="22" fill="#8E4E2C" opacity=".28"/>
+</svg>
